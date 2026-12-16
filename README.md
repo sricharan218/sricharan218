@@ -33,6 +33,6 @@ I build reliable backend systems and care about clean APIs, solid data modeling 
 
 ## 📫 Contact
 
-- LinkedIn: _add link_
-- Email: _add email_
-- Portfolio: _add link_
+- LinkedIn: 
+- Email: 
+- Portfolio: 
