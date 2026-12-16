@@ -22,8 +22,8 @@ I build reliable backend systems and care about clean APIs, solid data modeling 
 
 | Project | Description | Stack |
 |---|---|---|
-| _Coming soon_ | _REST API service with auth, database and tests_ | _Java, Spring Boot_ |
-| _Coming soon_ | _Short description_ | _Tech_ |
+| - | _REST API service with auth, database and tests_ | _Java, Spring Boot_ |
+| - | _Short description_ | _Tech_ |
 
 ## 📌 Currently
 
